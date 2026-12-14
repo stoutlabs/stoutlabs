@@ -1,5 +1,5 @@
 <a href="https://www.stoutlabs.com">
-  <img src="assets/banner.svg" width="100%" alt="stoutlabs_ — Full-stack web developer: data-heavy sites, fast front-ends, and the plumbing behind them.">
+  <img src="assets/banner.svg" width="100%" alt="stoutlabs_ — Full-stack web developer: data-heavy sites and fast front-ends.">
 </a>
 
 Self-taught since typing BASIC out of magazines on the family Commodore 64. 25+ years in: from agency work for brands like Lipton, TGI Fridays, Gaylord Opryland and Mervyn’s to lead dev on [World Population Review](https://worldpopulationreview.com). Based in East Tennessee.
@@ -23,7 +23,7 @@ Most of my work lives in private repos, so here’s the short version:
 
 </details>
 
-### Lately, mostly in private repos
+### Most work is in private repos
 
 <img src="https://streak-stats.demolab.com/?user=stoutlabs&background=2A1235&border=3B1450&stroke=3B1450&ring=FF3FA4&fire=C96A3D&currStreakNum=F7EEDF&sideNums=F7EEDF&currStreakLabel=FF3FA4&sideLabels=F3E4C9&dates=F3E4C9&border_radius=0&card_width=1200&card_height=200" width="100%" alt="Daniel's GitHub contribution streak">
 
